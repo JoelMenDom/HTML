@@ -1,5 +1,7 @@
 ## 📌 Sobre el Repositorio
 Repositorio personal para mejorar en HTML, documentación hecha con IA (Claude.ai) para guiarme.
+Contiene ejercicios desde lo más básico hasta lo más complejo con proyecto final.
+Listo para usarse en cualquier momento
 
 # 🗂️ SECTOR 1 — Desarrollo Web
 ## Bloque A: HTML — Estructura del contenido
